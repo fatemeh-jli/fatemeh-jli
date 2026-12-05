@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fatemeh-jli">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF" />
-  </a>
-  <a href="https://www.linkedin.com/in/fatemeh-jalali-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <a href="mailto:fatemehjjalali@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat&logo=gmail&logoColor=EA4335" />
+  <a href="https://github.com/fatemeh-jli" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/fatemeh-jalali-dev/" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>&nbsp;
+  <a href="mailto:fatemehjjalali@gmail.com" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/Email-161B22?style=flat&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 
@@ -28,21 +28,22 @@ I'm drawn to the logic behind software — building with Python, exploring backe
 ### Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/Flutter-161B22?style=flat&logo=flutter&logoColor=02569B" />
-  <img src="https://img.shields.io/badge/Dart-161B22?style=flat&logo=dart&logoColor=0175C2" />
-  <img src="https://img.shields.io/badge/NumPy-161B22?style=flat&logo=numpy&logoColor=4DABCF" />
-  <img src="https://img.shields.io/badge/Postman-161B22?style=flat&logo=postman&logoColor=FF6C37" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flutter-161B22?style=flat&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-161B22?style=flat&logo=dart&logoColor=0175C2" alt="Dart" />
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=flat&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Postman-161B22?style=flat&logo=postman&logoColor=FF6C37" alt="Postman" />
 </p>
 
 ### Currently Learning
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-172554?style=flat&logo=csharp&logoColor=9B72CB" />
-  <img src="https://img.shields.io/badge/.NET-172554?style=flat&logo=dotnet&logoColor=512BD4" />
-  <img src="https://img.shields.io/badge/SQL-172554?style=flat&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Networking-172554?style=flat&logo=cisco&logoColor=49A942" />
+  <img src="https://img.shields.io/badge/C%23-172554?style=flat&logo=csharp&logoColor=9B72CB" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/.NET-172554?style=flat&logo=dotnet&logoColor=512BD4" alt=".NET" />
+  <img src="https://img.shields.io/badge/SQL-172554?style=flat&logo=postgresql&logoColor=4169E1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Networking-172554?style=flat&logo=cisco&logoColor=49A942" alt="Networking" />
 </p>
 
 ### Languages
