@@ -1,45 +1,32 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=1200&color=3B82F6&center=true&vCenter=true&width=520&height=40&lines=Backend+Development;Python+%7C+Linux+%7C+Networking;Building+Practical+Software" alt="Backend Development" />
-
-<br/>
-
 # Fatemeh Jalali
 
-### Undefined, but not uninitialized.
+### Backend Development · Python · Linux · Networking
 
-[![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/fatemeh-jli)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1800&color=3B82F6&center=true&vCenter=true&width=520&height=40&lines=Undefined%2C+but+not+uninitialized." alt="Undefined, but not uninitialized." />
+
+[![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/fatemeh-jli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatemeh-jalali-dev/)
 
 </div>
 
 ---
 
-### 👋 About Me
+### About Me
 
-I'm interested in backend development and building practical software.
+I build practical software and enjoy understanding what happens behind the scenes — from backend logic and databases to networks and system behavior.
 
-Python is my strongest programming language, and I enjoy exploring how applications, databases, APIs, and systems work together.
+### Projects
 
-My projects also touch web development, Linux, automation, computer vision, and mobile applications.
+- **[Poolito](https://github.com/fatemeh-jli/poolito-telegram-bot)** — Telegram-based personal finance tracker.
+- **[AI Face Access Control](https://github.com/fatemeh-jli/ai-face-access-control)** — Face recognition and access control system.
+- **[HIR Studio](https://github.com/fatemeh-jli/hir-studio-site)** — Personalized wooden-products e-commerce experience.
+- **[Linux Monitor](https://github.com/fatemeh-jli/linux-monitor-bash)** — Linux resource monitoring with Bash.
+- **[Flower App](https://github.com/fatemeh-jli/flower_app)** — Flutter-based flower shop interface.
 
-- 🐍 Focused on Python and backend development
-- 🌐 Exploring networking and system fundamentals
-- 🛠️ Learning by building and experimenting
-- 💡 Interested in practical software and well-designed systems
-
-### 🚀 Start Here
-
-| Project | Description |
-|---|---|
-| [Poolito](https://github.com/fatemeh-jli/poolito-telegram-bot) | A Telegram personal finance bot for tracking income, expenses, and financial reports. |
-| [AI Face Access Control](https://github.com/fatemeh-jli/ai-face-access-control) | A face-recognition-based access control project using computer vision. |
-| [HIR Studio](https://github.com/fatemeh-jli/hir-studio-site) | A personalized wooden-products e-commerce concept with a custom visual identity. |
-| [Linux Monitor](https://github.com/fatemeh-jli/linux-monitor-bash) | A Bash tool for monitoring CPU, memory, and disk usage. |
-| [Flower App](https://github.com/fatemeh-jli/flower_app) | A Flutter flower-shop UI project. |
-
-### 🧰 Tech Stack
+### Tech Stack
 
 <div align="center">
 
@@ -49,7 +36,7 @@ My projects also touch web development, Linux, automation, computer vision, and 
 ![Dart](https://img.shields.io/badge/Dart-2563EB?style=flat-square&logo=dart&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-2563EB?style=flat-square&logo=gnubash&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-2563EB?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=databricks&logoColor=white)
 ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
@@ -67,7 +54,7 @@ My projects also touch web development, Linux, automation, computer vision, and 
 
 </div>
 
-### 🌱 Currently Learning
+### Currently Learning
 
 <div align="center">
 
@@ -81,8 +68,8 @@ My projects also touch web development, Linux, automation, computer vision, and 
 
 ---
 
-<div align="center">
+### Languages
 
-*Keep exploring. Keep building.*
+- Persian: Native
+- English: B2
 
-</div>
